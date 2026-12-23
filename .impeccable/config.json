@@ -1,0 +1,35 @@
+{
+  "detector": {
+    "ignoreRules": [],
+    "ignoreFiles": [],
+    "ignoreValues": [
+      {
+        "rule": "broken-image",
+        "value": "*",
+        "files": [
+          "data/raw/ecb_decision.html"
+        ],
+        "createdAt": "2026-12-23T18:41:16.483Z",
+        "reason": "agent: third-party web page downloaded as parsing test input, not project UI; must stay byte-identical to the source"
+      },
+      {
+        "rule": "flat-type-hierarchy",
+        "value": "*",
+        "files": [
+          "data/raw/ecb_decision.html"
+        ],
+        "createdAt": "2026-12-23T18:41:16.501Z",
+        "reason": "agent: third-party web page downloaded as parsing test input, not project UI; must stay byte-identical to the source"
+      },
+      {
+        "rule": "skipped-heading",
+        "value": "*",
+        "files": [
+          "data/raw/ecb_decision.html"
+        ],
+        "createdAt": "2026-12-23T18:41:16.516Z",
+        "reason": "agent: third-party web page downloaded as parsing test input, not project UI; must stay byte-identical to the source"
+      }
+    ]
+  }
+}
