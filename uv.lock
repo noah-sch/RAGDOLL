@@ -1693,10 +1693,14 @@ version = "0.1.0"
 source = { editable = "." }
 dependencies = [
     { name = "docling" },
+    { name = "pydantic" },
 ]
 
 [package.metadata]
-requires-dist = [{ name = "docling", specifier = ">=2.159.2" }]
+requires-dist = [
+    { name = "docling", specifier = ">=2.159.2" },
+    { name = "pydantic", specifier = ">=2.14.4" },
+]
 
 [[package]]
 name = "rapidocr"
